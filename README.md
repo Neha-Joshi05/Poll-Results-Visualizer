@@ -86,7 +86,18 @@ streamlit run app.py
 ---
 
 ## 📸 Screenshots
-> Add your screenshots from the `images/` folder here after running the project.
+
+### 📊 Dashboard Overview
+![Dashboard](images/dashboard.png)
+
+### 🔧 Tool Preference Chart
+![Bar Chart](images/bar_charts.png)
+
+### 🥧 Tool Share Pie Chart
+![Pie Chart](images/pie_chart.png)
+
+### 💬 Feedback Word Cloud
+![Word Cloud](images/wordcloud.png)
 
 ---
 

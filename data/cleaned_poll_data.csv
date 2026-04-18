@@ -1,0 +1,201 @@
+Timestamp,Age Group,Gender,Preferred Tool,Satisfaction (1-5),Region,Feedback,Date,Month,Feedback Length
+2024-01-01,18-24,Female,R,2,East,Could be improved,2024-01-01,January,17
+2024-01-02,45-54,Male,Tableau,2,South,Very useful and informative,2024-01-02,January,27
+2024-01-04,18-24,Male,R,1,East,Needs more features,2024-01-04,January,19
+2024-01-04,35-44,Female,Python,3,West,Too complex for beginners,2024-01-04,January,25
+2024-01-04,18-24,Male,Power Bi,2,South,Too complex for beginners,2024-01-04,January,25
+2024-01-05,35-44,Female,Power Bi,2,West,Simple and effective,2024-01-05,January,20
+2024-01-05,55+,Non-Binary,Tableau,2,South,Very useful and informative,2024-01-05,January,27
+2024-01-06,55+,Female,Python,1,East,Needs more features,2024-01-06,January,19
+2024-01-06,25-34,Female,Tableau,1,West,Too complex for beginners,2024-01-06,January,25
+2024-01-07,25-34,Female,Excel,1,Central,Great experience overall,2024-01-07,January,24
+2024-01-08,45-54,Female,Python,1,Central,Could be improved,2024-01-08,January,17
+2024-01-09,35-44,Female,Excel,1,East,Would use again,2024-01-09,January,15
+2024-01-09,45-54,Non-Binary,Python,4,Central,Needs more features,2024-01-09,January,19
+2024-01-09,18-24,Female,Power Bi,2,North,Too complex for beginners,2024-01-09,January,25
+2024-01-10,35-44,Female,Excel,4,West,Highly recommended,2024-01-10,January,18
+2024-01-11,18-24,Male,Excel,1,Central,Could be improved,2024-01-11,January,17
+2024-01-11,25-34,Male,Python,5,East,Too complex for beginners,2024-01-11,January,25
+2024-01-12,45-54,Male,Excel,3,South,Simple and effective,2024-01-12,January,20
+2024-01-12,45-54,Non-Binary,R,1,North,Highly recommended,2024-01-12,January,18
+2024-01-12,18-24,Non-Binary,Excel,2,East,"Average, nothing special",2024-01-12,January,24
+2024-01-12,45-54,Male,Tableau,2,Central,Would use again,2024-01-12,January,15
+2024-01-13,55+,Female,Excel,2,North,Great experience overall,2024-01-13,January,24
+2024-01-13,35-44,Non-Binary,Power Bi,2,East,Very useful and informative,2024-01-13,January,27
+2024-01-14,55+,Male,Excel,5,South,Very useful and informative,2024-01-14,January,27
+2024-01-14,45-54,Non-Binary,Excel,1,North,Great experience overall,2024-01-14,January,24
+2024-01-15,45-54,Female,R,5,South,Needs more features,2024-01-15,January,19
+2024-01-15,35-44,Non-Binary,Python,3,South,Needs more features,2024-01-15,January,19
+2024-01-15,55+,Female,Power Bi,2,Central,"Average, nothing special",2024-01-15,January,24
+2024-01-16,25-34,Female,Python,1,North,Great experience overall,2024-01-16,January,24
+2024-01-18,18-24,Male,Python,2,North,Highly recommended,2024-01-18,January,18
+2024-01-18,35-44,Non-Binary,Excel,2,East,Highly recommended,2024-01-18,January,18
+2024-01-18,35-44,Non-Binary,Power Bi,2,Central,Highly recommended,2024-01-18,January,18
+2024-01-19,18-24,Non-Binary,Python,2,South,Would use again,2024-01-19,January,15
+2024-01-20,25-34,Non-Binary,Python,5,South,Very useful and informative,2024-01-20,January,27
+2024-01-20,25-34,Male,Excel,4,West,Great experience overall,2024-01-20,January,24
+2024-01-21,55+,Male,Power Bi,2,South,Could be improved,2024-01-21,January,17
+2024-01-21,18-24,Female,Excel,4,North,Highly recommended,2024-01-21,January,18
+2024-01-21,35-44,Male,Power Bi,2,Central,Needs more features,2024-01-21,January,19
+2024-01-21,18-24,Non-Binary,Excel,1,South,Very useful and informative,2024-01-21,January,27
+2024-01-22,35-44,Male,Python,3,Central,Simple and effective,2024-01-22,January,20
+2024-01-25,45-54,Non-Binary,R,3,Central,Too complex for beginners,2024-01-25,January,25
+2024-01-26,35-44,Female,Python,3,East,"Loved it, very helpful",2024-01-26,January,22
+2024-01-27,18-24,Non-Binary,Excel,5,East,Needs more features,2024-01-27,January,19
+2024-01-28,55+,Non-Binary,Python,5,Central,Too complex for beginners,2024-01-28,January,25
+2024-01-28,25-34,Non-Binary,R,3,East,Very useful and informative,2024-01-28,January,27
+2024-01-28,45-54,Non-Binary,Excel,2,East,Could be improved,2024-01-28,January,17
+2024-01-28,45-54,Male,Power Bi,4,West,Needs more features,2024-01-28,January,19
+2024-01-29,35-44,Male,Tableau,2,East,"Average, nothing special",2024-01-29,January,24
+2024-01-29,45-54,Female,Power Bi,4,North,Would use again,2024-01-29,January,15
+2024-01-29,45-54,Non-Binary,Python,5,North,Very useful and informative,2024-01-29,January,27
+2024-01-29,45-54,Male,Excel,4,South,Very useful and informative,2024-01-29,January,27
+2024-01-30,55+,Female,Power Bi,4,South,"Average, nothing special",2024-01-30,January,24
+2024-01-30,55+,Female,R,4,Central,Simple and effective,2024-01-30,January,20
+2024-01-30,55+,Female,Excel,1,Central,Needs more features,2024-01-30,January,19
+2024-01-30,18-24,Female,Python,5,North,Would use again,2024-01-30,January,15
+2024-02-01,25-34,Male,Python,2,East,Needs more features,2024-02-01,February,19
+2024-02-01,35-44,Male,R,3,West,Would use again,2024-02-01,February,15
+2024-02-01,55+,Female,Power Bi,5,Central,Great experience overall,2024-02-01,February,24
+2024-02-02,18-24,Male,Excel,2,North,"Average, nothing special",2024-02-02,February,24
+2024-02-03,45-54,Male,Excel,2,Central,Could be improved,2024-02-03,February,17
+2024-02-03,18-24,Male,Excel,4,West,"Average, nothing special",2024-02-03,February,24
+2024-02-03,18-24,Female,Python,5,North,"Loved it, very helpful",2024-02-03,February,22
+2024-02-04,25-34,Male,Excel,3,West,Too complex for beginners,2024-02-04,February,25
+2024-02-04,35-44,Non-Binary,Tableau,3,East,Would use again,2024-02-04,February,15
+2024-02-04,18-24,Male,Tableau,3,East,Could be improved,2024-02-04,February,17
+2024-02-05,55+,Non-Binary,Python,1,North,"Loved it, very helpful",2024-02-05,February,22
+2024-02-05,55+,Male,Python,5,East,Could be improved,2024-02-05,February,17
+2024-02-05,18-24,Male,Power Bi,2,North,Highly recommended,2024-02-05,February,18
+2024-02-05,18-24,Non-Binary,R,3,West,Needs more features,2024-02-05,February,19
+2024-02-07,45-54,Male,Power Bi,3,North,Simple and effective,2024-02-07,February,20
+2024-02-07,18-24,Female,Excel,3,North,"Loved it, very helpful",2024-02-07,February,22
+2024-02-10,45-54,Male,Python,2,Central,Would use again,2024-02-10,February,15
+2024-02-10,45-54,Non-Binary,Python,2,Central,"Average, nothing special",2024-02-10,February,24
+2024-02-11,35-44,Female,Python,5,Central,Great experience overall,2024-02-11,February,24
+2024-02-13,25-34,Male,Power Bi,1,South,Great experience overall,2024-02-13,February,24
+2024-02-13,45-54,Male,Python,1,West,"Loved it, very helpful",2024-02-13,February,22
+2024-02-14,45-54,Male,Excel,3,East,"Loved it, very helpful",2024-02-14,February,22
+2024-02-15,25-34,Non-Binary,Power Bi,2,East,Highly recommended,2024-02-15,February,18
+2024-02-15,35-44,Non-Binary,R,2,North,Could be improved,2024-02-15,February,17
+2024-02-16,25-34,Male,R,2,West,Could be improved,2024-02-16,February,17
+2024-02-16,35-44,Male,Excel,5,North,Could be improved,2024-02-16,February,17
+2024-02-16,25-34,Female,Python,5,South,Very useful and informative,2024-02-16,February,27
+2024-02-17,25-34,Male,Python,5,Central,Very useful and informative,2024-02-17,February,27
+2024-02-18,25-34,Male,R,5,West,"Loved it, very helpful",2024-02-18,February,22
+2024-02-18,25-34,Female,R,2,West,"Average, nothing special",2024-02-18,February,24
+2024-02-18,55+,Non-Binary,Python,2,North,"Average, nothing special",2024-02-18,February,24
+2024-02-18,35-44,Female,Excel,1,Central,"Loved it, very helpful",2024-02-18,February,22
+2024-02-18,45-54,Female,Excel,4,North,Would use again,2024-02-18,February,15
+2024-02-19,25-34,Non-Binary,Excel,4,South,Great experience overall,2024-02-19,February,24
+2024-02-20,45-54,Non-Binary,Tableau,3,South,Could be improved,2024-02-20,February,17
+2024-02-21,35-44,Non-Binary,Tableau,1,West,Would use again,2024-02-21,February,15
+2024-02-21,55+,Female,Python,5,South,Needs more features,2024-02-21,February,19
+2024-02-23,45-54,Non-Binary,Excel,5,West,Great experience overall,2024-02-23,February,24
+2024-02-24,45-54,Non-Binary,Python,5,North,"Loved it, very helpful",2024-02-24,February,22
+2024-02-24,25-34,Male,Excel,1,Central,"Average, nothing special",2024-02-24,February,24
+2024-02-24,18-24,Male,Python,1,North,Very useful and informative,2024-02-24,February,27
+2024-02-24,18-24,Female,Python,2,Central,Simple and effective,2024-02-24,February,20
+2024-02-27,18-24,Female,Excel,3,South,Too complex for beginners,2024-02-27,February,25
+2024-02-28,35-44,Female,Power Bi,1,North,Great experience overall,2024-02-28,February,24
+2024-02-28,55+,Female,Python,5,Central,Simple and effective,2024-02-28,February,20
+2024-02-28,18-24,Female,Excel,4,Central,"Average, nothing special",2024-02-28,February,24
+2024-02-29,18-24,Non-Binary,Power Bi,5,East,Would use again,2024-02-29,February,15
+2024-02-29,55+,Male,Python,4,Central,"Loved it, very helpful",2024-02-29,February,22
+2024-03-04,45-54,Female,Python,1,North,Could be improved,2024-03-04,March,17
+2024-03-04,45-54,Female,Excel,1,South,"Average, nothing special",2024-03-04,March,24
+2024-03-05,45-54,Male,Python,5,West,"Average, nothing special",2024-03-05,March,24
+2024-03-06,18-24,Non-Binary,Tableau,1,Central,Would use again,2024-03-06,March,15
+2024-03-08,18-24,Male,Excel,3,South,Too complex for beginners,2024-03-08,March,25
+2024-03-09,25-34,Female,Python,3,East,"Loved it, very helpful",2024-03-09,March,22
+2024-03-09,18-24,Male,Python,3,North,Could be improved,2024-03-09,March,17
+2024-03-09,55+,Male,Tableau,3,West,Simple and effective,2024-03-09,March,20
+2024-03-09,55+,Female,Python,1,East,Needs more features,2024-03-09,March,19
+2024-03-10,35-44,Female,R,1,North,Too complex for beginners,2024-03-10,March,25
+2024-03-10,25-34,Female,Excel,2,West,Could be improved,2024-03-10,March,17
+2024-03-11,35-44,Male,Excel,1,East,"Average, nothing special",2024-03-11,March,24
+2024-03-11,45-54,Male,Python,2,East,"Average, nothing special",2024-03-11,March,24
+2024-03-12,35-44,Male,Python,1,West,Very useful and informative,2024-03-12,March,27
+2024-03-12,25-34,Non-Binary,Power Bi,2,East,"Loved it, very helpful",2024-03-12,March,22
+2024-03-12,45-54,Non-Binary,Excel,3,West,Highly recommended,2024-03-12,March,18
+2024-03-13,55+,Female,Tableau,3,South,"Average, nothing special",2024-03-13,March,24
+2024-03-14,18-24,Non-Binary,Power Bi,3,East,Great experience overall,2024-03-14,March,24
+2024-03-15,18-24,Non-Binary,Python,3,North,"Loved it, very helpful",2024-03-15,March,22
+2024-03-15,35-44,Female,Power Bi,2,Central,Could be improved,2024-03-15,March,17
+2024-03-16,35-44,Male,Excel,5,Central,Great experience overall,2024-03-16,March,24
+2024-03-16,25-34,Non-Binary,R,3,East,Very useful and informative,2024-03-16,March,27
+2024-03-17,45-54,Non-Binary,Python,1,North,Could be improved,2024-03-17,March,17
+2024-03-17,35-44,Female,Tableau,5,Central,"Loved it, very helpful",2024-03-17,March,22
+2024-03-18,18-24,Non-Binary,Excel,1,Central,"Average, nothing special",2024-03-18,March,24
+2024-03-18,25-34,Non-Binary,Tableau,3,North,"Loved it, very helpful",2024-03-18,March,22
+2024-03-18,45-54,Non-Binary,R,4,East,Highly recommended,2024-03-18,March,18
+2024-03-20,55+,Non-Binary,Python,2,East,Great experience overall,2024-03-20,March,24
+2024-03-21,55+,Male,Power Bi,4,Central,Great experience overall,2024-03-21,March,24
+2024-03-21,35-44,Female,R,1,North,Would use again,2024-03-21,March,15
+2024-03-22,45-54,Female,Python,5,Central,Great experience overall,2024-03-22,March,24
+2024-03-22,35-44,Male,Python,4,North,Great experience overall,2024-03-22,March,24
+2024-03-22,35-44,Male,Excel,1,West,"Average, nothing special",2024-03-22,March,24
+2024-03-22,18-24,Male,Excel,5,South,Would use again,2024-03-22,March,15
+2024-03-23,45-54,Non-Binary,Python,2,South,Simple and effective,2024-03-23,March,20
+2024-03-23,55+,Male,Tableau,3,North,Needs more features,2024-03-23,March,19
+2024-03-24,45-54,Non-Binary,Python,5,North,"Loved it, very helpful",2024-03-24,March,22
+2024-03-24,45-54,Non-Binary,Excel,1,East,Simple and effective,2024-03-24,March,20
+2024-03-25,18-24,Female,Power Bi,1,East,Highly recommended,2024-03-25,March,18
+2024-03-26,45-54,Male,Python,3,East,Would use again,2024-03-26,March,15
+2024-03-27,45-54,Non-Binary,Python,5,West,Very useful and informative,2024-03-27,March,27
+2024-03-28,55+,Non-Binary,Python,2,North,Could be improved,2024-03-28,March,17
+2024-03-28,35-44,Non-Binary,Power Bi,5,East,Great experience overall,2024-03-28,March,24
+2024-03-28,18-24,Female,Python,3,Central,Needs more features,2024-03-28,March,19
+2024-03-28,25-34,Female,R,2,East,Would use again,2024-03-28,March,15
+2024-03-28,18-24,Female,Tableau,1,Central,"Loved it, very helpful",2024-03-28,March,22
+2024-03-29,25-34,Male,Excel,5,Central,Too complex for beginners,2024-03-29,March,25
+2024-03-30,45-54,Female,Power Bi,4,West,Great experience overall,2024-03-30,March,24
+2024-03-30,45-54,Female,Python,3,South,Great experience overall,2024-03-30,March,24
+2024-03-30,45-54,Non-Binary,R,5,South,Could be improved,2024-03-30,March,17
+2024-03-31,45-54,Female,Power Bi,2,Central,Too complex for beginners,2024-03-31,March,25
+2024-04-01,55+,Male,Excel,1,East,Highly recommended,2024-04-01,April,18
+2024-04-01,25-34,Non-Binary,Python,1,West,Very useful and informative,2024-04-01,April,27
+2024-04-02,45-54,Non-Binary,Excel,3,South,Needs more features,2024-04-02,April,19
+2024-04-03,35-44,Male,R,3,North,Highly recommended,2024-04-03,April,18
+2024-04-03,45-54,Female,Python,4,South,Very useful and informative,2024-04-03,April,27
+2024-04-04,55+,Non-Binary,Excel,5,East,Simple and effective,2024-04-04,April,20
+2024-04-04,35-44,Non-Binary,Python,1,West,"Average, nothing special",2024-04-04,April,24
+2024-04-04,35-44,Female,R,3,West,Too complex for beginners,2024-04-04,April,25
+2024-04-05,18-24,Female,R,3,East,"Average, nothing special",2024-04-05,April,24
+2024-04-05,35-44,Male,Python,5,West,Too complex for beginners,2024-04-05,April,25
+2024-04-06,18-24,Male,Tableau,4,North,Very useful and informative,2024-04-06,April,27
+2024-04-06,45-54,Female,Tableau,1,North,Very useful and informative,2024-04-06,April,27
+2024-04-07,25-34,Male,R,2,East,Could be improved,2024-04-07,April,17
+2024-04-07,25-34,Female,R,4,South,"Loved it, very helpful",2024-04-07,April,22
+2024-04-08,45-54,Female,R,1,Central,Simple and effective,2024-04-08,April,20
+2024-04-08,55+,Female,Tableau,2,West,Highly recommended,2024-04-08,April,18
+2024-04-09,55+,Non-Binary,Python,5,West,Too complex for beginners,2024-04-09,April,25
+2024-04-11,55+,Female,Tableau,2,East,Too complex for beginners,2024-04-11,April,25
+2024-04-13,55+,Female,R,1,West,"Average, nothing special",2024-04-13,April,24
+2024-04-13,35-44,Female,Excel,5,West,Very useful and informative,2024-04-13,April,27
+2024-04-13,45-54,Male,Python,3,North,"Average, nothing special",2024-04-13,April,24
+2024-04-13,25-34,Male,Tableau,4,West,"Loved it, very helpful",2024-04-13,April,22
+2024-04-15,55+,Non-Binary,Python,2,Central,"Loved it, very helpful",2024-04-15,April,22
+2024-04-16,18-24,Non-Binary,Tableau,4,North,Needs more features,2024-04-16,April,19
+2024-04-16,18-24,Female,Python,3,West,Highly recommended,2024-04-16,April,18
+2024-04-17,18-24,Male,Power Bi,5,West,Very useful and informative,2024-04-17,April,27
+2024-04-18,18-24,Female,Excel,2,East,Very useful and informative,2024-04-18,April,27
+2024-04-19,18-24,Non-Binary,Power Bi,5,South,"Loved it, very helpful",2024-04-19,April,22
+2024-04-20,45-54,Non-Binary,Tableau,4,South,"Loved it, very helpful",2024-04-20,April,22
+2024-04-20,45-54,Non-Binary,R,1,Central,Highly recommended,2024-04-20,April,18
+2024-04-20,55+,Male,R,2,Central,Too complex for beginners,2024-04-20,April,25
+2024-04-20,25-34,Non-Binary,Python,5,West,Highly recommended,2024-04-20,April,18
+2024-04-21,55+,Male,Excel,5,Central,Great experience overall,2024-04-21,April,24
+2024-04-22,18-24,Female,Power Bi,5,East,Could be improved,2024-04-22,April,17
+2024-04-23,25-34,Non-Binary,Python,2,North,Very useful and informative,2024-04-23,April,27
+2024-04-23,18-24,Male,R,5,South,Great experience overall,2024-04-23,April,24
+2024-04-23,35-44,Male,Python,5,East,Very useful and informative,2024-04-23,April,27
+2024-04-24,55+,Non-Binary,Python,1,East,Would use again,2024-04-24,April,15
+2024-04-24,55+,Non-Binary,Tableau,3,South,Highly recommended,2024-04-24,April,18
+2024-04-26,25-34,Non-Binary,Power Bi,1,West,"Loved it, very helpful",2024-04-26,April,22
+2024-04-27,25-34,Female,Excel,4,West,Highly recommended,2024-04-27,April,18
+2024-04-28,45-54,Non-Binary,Python,1,South,Too complex for beginners,2024-04-28,April,25
+2024-04-28,35-44,Non-Binary,Python,3,South,Very useful and informative,2024-04-28,April,27
+2024-04-29,25-34,Male,Python,3,West,"Loved it, very helpful",2024-04-29,April,22
+2024-04-30,55+,Female,Tableau,4,North,Too complex for beginners,2024-04-30,April,25
+2024-04-30,25-34,Female,Tableau,1,West,Highly recommended,2024-04-30,April,18

@@ -33,6 +33,7 @@ To process raw poll data, perform exploratory data analysis, and present results
 ## 📁 Folder Structure
 
 Poll-Results-Visualizer/
+
 │
 ├── data/
 │   ├── poll_data.csv
